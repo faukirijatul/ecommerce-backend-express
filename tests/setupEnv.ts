@@ -1,0 +1,11 @@
+process.env.NODE_ENV = "test";
+process.env.PORT = "8500";
+process.env.DATABASE_URI = "mongodb://127.0.0.1:27017/rupaka_test";
+process.env.JWT_SECRET = "test-jwt-secret";
+process.env.JWT_REFRESH_TOKEN_SECRET = "test-jwt-refresh-secret";
+process.env.CLIENT_URL = "http://localhost:5173";
+process.env.ORIGIN = "http://localhost:5173";
+process.env.STRIPE_SECRET_KEY = "sk_test_dummy_key";
+process.env.CLOUDINARY_CLOUD_NAME = "test-cloud";
+process.env.CLOUDINARY_API_KEY = "test-key";
+process.env.CLOUDINARY_API_SECRET = "test-secret";
