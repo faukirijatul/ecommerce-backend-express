@@ -19,6 +19,7 @@ Complete reference for the Rupaka REST API.
 |---|---|
 | Base URL (local) | `http://localhost:8500` |
 | Base path | `/api/v1` |
+| Interactive docs (Swagger UI) | `/api-docs` |
 | Request body | `application/json` (products use `multipart/form-data`) |
 | Auth transport | Cookies: `token` (5 min) and `refreshToken` (30 days) |
 | Credentials | Frontend must send `withCredentials: true` / `credentials: "include"` |

@@ -3,8 +3,10 @@ import "dotenv/config";
 import cors from "cors";
 import morgan from "morgan";
 import cookieParser from "cookie-parser";
+import swaggerUi from "swagger-ui-express";
 
 import connectDb from "./config/mongodb.js";
+import { swaggerSpec } from "./config/swagger.js";
 import userRouter from "./routes/user.route.js";
 import productRouter from "./routes/product.route.js";
 import cartRouter from "./routes/cart.route.js";
@@ -69,6 +71,8 @@ app.get("/", (req, res) => {
     ],
   });
 });
+
+app.use("/api-docs", swaggerUi.serve, swaggerUi.setup(swaggerSpec));
 
 app.use(`${apiVersion}/users`, userRouter);
 app.use(`${apiVersion}/products`, productRouter);
